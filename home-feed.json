@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T11:39:50+09:00",
+  "generatedAt": "2026-11-29T14:17:58+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -452,19 +452,6 @@
   },
   "next": [
     {
-      "url": "/91",
-      "path": "/91",
-      "title": "아르마딜로",
-      "date": "2026.10.29",
-      "analysis": 100,
-      "translation": 100,
-      "review": 100,
-      "average": 100,
-      "platform": "fc",
-      "test": "pending",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCXN2I%2FdJMcajxAH8G%2FAAAAAAAAAAAAAAAAAAAAACZkRE3wkzmcked1Zvb8i3Q0QOZSxUPvWzlmZD_saqgZ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DrNFN7wb7W6h5VvMPruZag%252F33Xvc%253D"
-    },
-    {
       "url": "/82",
       "path": "/82",
       "title": "패미컴 점프 영웅열전",
@@ -484,24 +471,11 @@
       "date": "2026.10.11",
       "analysis": 100,
       "translation": 100,
-      "review": 80,
-      "average": 93,
+      "review": 100,
+      "average": 100,
       "platform": "ps2",
       "test": "progress",
       "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FldPXH%2FdJMcacdN7EI%2FAAAAAAAAAAAAAAAAAAAAALkxpUh_GE41gFxmid6gKNAfefQrIx5p2V3b469NcaQJ%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DCvTfRWzpQA%252Bbil09LWTCUOY%252Fde4%253D"
-    },
-    {
-      "url": "/68",
-      "path": "/68",
-      "title": "흑의검",
-      "date": "2026.10.10",
-      "analysis": 100,
-      "translation": 100,
-      "review": 100,
-      "average": 100,
-      "platform": "ps1",
-      "test": "pending",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbFXdoG%2FdJMcajcUw2E%2FAAAAAAAAAAAAAAAAAAAAABrSUMtgeojKfEv0ZarwjyP9TSzsu9QKUfB5u7FmpjH6%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DaLUnEXgla9%252BiJLZ4w%252Buk1sVuSW0%253D"
     },
     {
       "url": "/14",
@@ -530,6 +504,19 @@
       "platform": "fc",
       "test": "complete",
       "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png"
+    },
+    {
+      "url": "/91",
+      "path": "/91",
+      "title": "아르마딜로",
+      "date": "2026.10.29",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "fc",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCXN2I%2FdJMcajxAH8G%2FAAAAAAAAAAAAAAAAAAAAACZkRE3wkzmcked1Zvb8i3Q0QOZSxUPvWzlmZD_saqgZ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DrNFN7wb7W6h5VvMPruZag%252F33Xvc%253D"
     },
     {
       "url": "/90",
@@ -621,6 +608,19 @@
       "platform": "fc",
       "test": "complete",
       "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F9S8E5%2FdJMcadDA7gm%2FAAAAAAAAAAAAAAAAAAAAAJ_pTumQJ1Gy7cKhsKNEFd_V5gJxMSvXClu7bRCfCsb0%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DK0BcEoAxAL3kQ681L8vtI9kdCJA%253D"
+    },
+    {
+      "url": "/68",
+      "path": "/68",
+      "title": "흑의검",
+      "date": "2026.10.10",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "ps1",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbFXdoG%2FdJMcajcUw2E%2FAAAAAAAAAAAAAAAAAAAAABrSUMtgeojKfEv0ZarwjyP9TSzsu9QKUfB5u7FmpjH6%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DaLUnEXgla9%252BiJLZ4w%252Buk1sVuSW0%253D"
     },
     {
       "url": "/63",
@@ -793,8 +793,8 @@
     }
   ],
   "nextSummary": {
-    "active": 5,
-    "complete": 21,
+    "active": 3,
+    "complete": 23,
     "total": 26
   },
   "history": [
