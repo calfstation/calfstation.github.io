@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T15:52:05+09:00",
+  "generatedAt": "2026-11-29T19:22:26+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -46,31 +46,55 @@
   ],
   "patch": [
     {
+      "url": "/116",
+      "path": "/116",
+      "title": "패미컴 점프: 영웅열전",
+      "date": "15:38:28",
+      "subtitle": "패미컴 점프: 영웅열전",
+      "displayTitle": "패미컴점프 한글패치"
+    },
+    {
+      "url": "/115",
+      "path": "/115",
+      "title": "열혈고교 피구부 MD 축구편",
+      "date": "14:23:01",
+      "subtitle": "열혈고교 피구부 MD 축구편",
+      "displayTitle": "열혈축구MD 한글패치"
+    },
+    {
       "url": "/109",
       "path": "/109",
       "title": "유유백서 파이널: 마계최강열전",
       "date": "2026.11.22",
       "subtitle": "유유백서 파이널: 마계최강열전",
       "displayTitle": "유유백서 파이널 한글패치"
-    },
-    {
-      "url": "/108",
-      "path": "/108",
-      "title": "공작왕 2: 환영성",
-      "date": "2026.11.22",
-      "subtitle": "공작왕 2: 환영성",
-      "displayTitle": "공작왕2 한글패치"
-    },
-    {
-      "url": "/107",
-      "path": "/107",
-      "title": "셉텐트리온",
-      "date": "2026.11.22",
-      "subtitle": "셉텐트리온",
-      "displayTitle": "셉텐트리온 한글패치"
     }
   ],
   "patchArchive": [
+    {
+      "url": "/116",
+      "path": "/116",
+      "title": "패미컴 점프: 영웅열전",
+      "date": "15:38:28",
+      "image": "https://calfstation.github.io/screenshots/famicom-jump-eiyuu-retsuden/cover.png",
+      "platform": "FC / 패미컴",
+      "platformCode": "fc",
+      "platformLabel": "패미컴",
+      "platformShort": "FC",
+      "displayTitle": "패미컴점프 한글패치"
+    },
+    {
+      "url": "/115",
+      "path": "/115",
+      "title": "열혈고교 피구부 MD 축구편",
+      "date": "14:23:01",
+      "image": "https://calfstation.github.io/screenshots/nekketsu-koukou-dodgeball-bu-soccer-hen-md/cover.png",
+      "platform": "MD / 메가 드라이브",
+      "platformCode": "md",
+      "platformLabel": "메가 드라이브",
+      "platformShort": "MD",
+      "displayTitle": "열혈축구MD 한글패치"
+    },
     {
       "url": "/109",
       "path": "/109",
@@ -409,32 +433,32 @@
     }
   ],
   "patchSummary": {
-    "total": 28,
+    "total": 30,
     "byPlatform": {
+      "fc": 18,
+      "md": 3,
       "sfc": 3,
-      "md": 2,
-      "fc": 17,
       "ps1": 1,
       "gb": 5
     },
     "platforms": [
       {
-        "code": "sfc",
-        "label": "슈퍼 패미컴",
-        "short": "SFC",
-        "count": 3
+        "code": "fc",
+        "label": "패미컴",
+        "short": "FC",
+        "count": 18
       },
       {
         "code": "md",
         "label": "메가 드라이브",
         "short": "MD",
-        "count": 2
+        "count": 3
       },
       {
-        "code": "fc",
-        "label": "패미컴",
-        "short": "FC",
-        "count": 17
+        "code": "sfc",
+        "label": "슈퍼 패미컴",
+        "short": "SFC",
+        "count": 3
       },
       {
         "code": "ps1",
