@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T15:41:17+09:00",
+  "generatedAt": "2026-11-29T15:52:05+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -452,6 +452,32 @@
   },
   "next": [
     {
+      "url": "/117",
+      "path": "/117",
+      "title": "다운타운 열혈행진곡 가자 대운동회",
+      "date": "15:50:02",
+      "analysis": 100,
+      "translation": 86,
+      "review": 0,
+      "average": 62,
+      "platform": "fc",
+      "test": "pending",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FL82Sc%2FdJMcadEatLY%2FAAAAAAAAAAAAAAAAAAAAADvyQF1h8W00ePpTuCYd89u4oJVoXcVpCyMHiEwwkDNz%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D0sFpJACp5kftOQQj%252FCxfmKME%252F%252Fs%253D"
+    },
+    {
+      "url": "/114",
+      "path": "/114",
+      "title": "쿠니오군의 돗지볼이다 전원집합!",
+      "date": "13:03:57",
+      "analysis": 100,
+      "translation": 67,
+      "review": 0,
+      "average": 56,
+      "platform": "sfc",
+      "test": "pending",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FFEl9E%2FdJMcaiTlYW4%2FAAAAAAAAAAAAAAAAAAAAAFHi8U5Tuh9bNhHKWMn6nTBJCF8MsKNPx6hroR7hOgRN%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3D0u6SA080nzaO6pEaLC6XBwbqgw0%253D"
+    },
+    {
       "url": "/72",
       "path": "/72",
       "title": "싸움대장 2",
@@ -793,9 +819,9 @@
     }
   ],
   "nextSummary": {
-    "active": 2,
+    "active": 4,
     "complete": 24,
-    "total": 26
+    "total": 28
   },
   "history": [
     {
