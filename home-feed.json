@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T14:17:58+09:00",
+  "generatedAt": "2026-11-29T15:41:17+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -452,19 +452,6 @@
   },
   "next": [
     {
-      "url": "/82",
-      "path": "/82",
-      "title": "패미컴 점프 영웅열전",
-      "date": "2026.10.23",
-      "analysis": 100,
-      "translation": 100,
-      "review": 100,
-      "average": 100,
-      "platform": "fc",
-      "test": "progress",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrCUvO%2FdJMb992FMRo%2FAAAAAAAAAAAAAAAAAAAAADWVH56t1ujJMjR1QR625T1ZV24xHhr-tWZS4eCdvTgf%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3De9B55J09o1xqPBHWleWeyj9tCYg%253D"
-    },
-    {
       "url": "/72",
       "path": "/72",
       "title": "싸움대장 2",
@@ -569,6 +556,19 @@
       "platform": "fc",
       "test": "complete",
       "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FMbnfh%2FdJMcagm6lp0%2FAAAAAAAAAAAAAAAAAAAAAFuBMHY5KEgyc_cOgkwfKm1JdPo5VrqktJ0YMxj_DN4s%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3DPNIEwKpeDr8uZRrFzXmnyFG7YhA%253D"
+    },
+    {
+      "url": "/82",
+      "path": "/82",
+      "title": "패미컴 점프 영웅열전",
+      "date": "2026.10.23",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "fc",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrCUvO%2FdJMb992FMRo%2FAAAAAAAAAAAAAAAAAAAAADWVH56t1ujJMjR1QR625T1ZV24xHhr-tWZS4eCdvTgf%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1796050799%26allow_ip%3D%26allow_referer%3D%26signature%3De9B55J09o1xqPBHWleWeyj9tCYg%253D"
     },
     {
       "url": "/73",
@@ -793,8 +793,8 @@
     }
   ],
   "nextSummary": {
-    "active": 3,
-    "complete": 23,
+    "active": 2,
+    "complete": 24,
     "total": 26
   },
   "history": [
