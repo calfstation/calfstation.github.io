@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-01T20:57:40+09:00",
+  "generatedAt": "2026-12-02T19:41:52+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -853,6 +853,14 @@
   },
   "history": [
     {
+      "url": "/119",
+      "path": "/119",
+      "title": "열혈물어 확장팩 제작기 - PAGE 1",
+      "date": "15:09:54",
+      "displayTitle": "열혈물어 확장팩 제작기 - PAGE 1",
+      "subtitle": "열혈물어 한글화 작업기 1"
+    },
+    {
       "url": "/105",
       "path": "/105",
       "title": "싸움대장 2 검수일지 - PAGE2",
@@ -867,14 +875,6 @@
       "date": "2026.10.28",
       "displayTitle": "싸움대장 2 검수일지 - PAGE1",
       "subtitle": "싸움대장 2 검수일지 한글화 작업기 1"
-    },
-    {
-      "url": "/77",
-      "path": "/77",
-      "title": "흑의 검 작업기 PAGE 1",
-      "date": "2026.10.14",
-      "displayTitle": "흑의 검 작업기 PAGE 1",
-      "subtitle": "흑의 검 작업기 한글화 작업기 1"
     }
   ]
 }
