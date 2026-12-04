@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T17:17:04+09:00",
+  "generatedAt": "2026-12-05T02:11:01+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,30 +18,38 @@
   ],
   "friends": [
     {
+      "name": "리키",
+      "text": "선생님 ㄷㄷ 이런거는 어떻게 만드시는건가요? 대단하시네요",
+      "link": "/119",
+      "commentId": "comment24023641",
+      "kind": "comment",
+      "time": 1796392620
+    },
+    {
       "name": "일개겜돌이",
       "text": "오...이게?? 저 이거 온달 장군으로 플레이 했었습니다 ㅋㅋㅋㅋ ㄱㅅ ⋯",
       "link": "/108",
       "commentId": "comment24022487",
       "kind": "comment",
-      "time": 1796224860
-    },
-    {
-      "name": "일개겜돌이",
-      "text": "으아...너무 감동입니다. 개쩌네요... 저장기능까지... 추억이 되살아⋯",
-      "link": "/116",
-      "commentId": "comment24022486",
-      "kind": "comment",
-      "time": 1796224800
+      "time": 1796223600
     }
   ],
   "recentCommentBackup": [
     {
+      "name": "리키",
+      "text": "선생님 ㄷㄷ 이런거는 어떻게 만드시는건가요? 대단하시네요",
+      "link": "/119",
+      "commentId": "comment24023641",
+      "kind": "comment",
+      "time": 1796392620
+    },
+    {
       "name": "일개겜돌이",
       "text": "오...이게?? 저 이거 온달 장군으로 플레이 했었습니다 ㅋㅋㅋㅋ ㄱㅅ ⋯",
       "link": "/108",
       "commentId": "comment24022487",
       "kind": "comment",
-      "time": 1796224860
+      "time": 1796223600
     },
     {
       "name": "일개겜돌이",
@@ -49,7 +57,7 @@
       "link": "/116",
       "commentId": "comment24022486",
       "kind": "comment",
-      "time": 1796224800
+      "time": 1796223600
     }
   ],
   "patch": [
