@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T23:19:37+09:00",
+  "generatedAt": "2026-12-06T23:21:46+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -535,32 +535,6 @@
   },
   "next": [
     {
-      "url": "/118",
-      "path": "/118",
-      "title": "모모타로 활극",
-      "date": "2026.11.30",
-      "analysis": 100,
-      "translation": 40,
-      "review": 0,
-      "average": 47,
-      "platform": "pce",
-      "test": "pending",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fb71eTj%2FdJMcaf9UGrX%2FAAAAAAAAAAAAAAAAAAAAABRAqRBJDxdwsJE-o7QWHg8g_H5FjOHkFVtdNOwn5tKV%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6haqm6FRQ92qmsyJyVFcL5dJ7x4%253D"
-    },
-    {
-      "url": "/117",
-      "path": "/117",
-      "title": "다운타운 열혈행진곡 가자 대운동회",
-      "date": "2026.11.29",
-      "analysis": 100,
-      "translation": 86,
-      "review": 0,
-      "average": 62,
-      "platform": "fc",
-      "test": "pending",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FL82Sc%2FdJMcadEatLY%2FAAAAAAAAAAAAAAAAAAAAADvyQF1h8W00ePpTuCYd89u4oJVoXcVpCyMHiEwwkDNz%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D860iS8oDCRwsQmdgGG9598g2GRo%253D"
-    },
-    {
       "url": "/114",
       "path": "/114",
       "title": "쿠니오군의 돗지볼이다 전원집합!",
@@ -601,6 +575,32 @@
     }
   ],
   "nextCompleted": [
+    {
+      "url": "/118",
+      "path": "/118",
+      "title": "모모타로 활극",
+      "date": "2026.11.30",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "pce",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fb71eTj%2FdJMcaf9UGrX%2FAAAAAAAAAAAAAAAAAAAAABRAqRBJDxdwsJE-o7QWHg8g_H5FjOHkFVtdNOwn5tKV%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6haqm6FRQ92qmsyJyVFcL5dJ7x4%253D"
+    },
+    {
+      "url": "/117",
+      "path": "/117",
+      "title": "다운타운 열혈행진곡 가자 대운동회",
+      "date": "2026.11.29",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "fc",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FL82Sc%2FdJMcadEatLY%2FAAAAAAAAAAAAAAAAAAAAADvyQF1h8W00ePpTuCYd89u4oJVoXcVpCyMHiEwwkDNz%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D860iS8oDCRwsQmdgGG9598g2GRo%253D"
+    },
     {
       "url": "/100",
       "path": "/100",
@@ -915,8 +915,8 @@
     }
   ],
   "nextSummary": {
-    "active": 5,
-    "complete": 24,
+    "active": 3,
+    "complete": 26,
     "total": 29
   },
   "history": [
