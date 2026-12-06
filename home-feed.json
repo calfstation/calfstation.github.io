@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T23:21:46+09:00",
+  "generatedAt": "2026-12-06T23:37:16+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -535,19 +535,6 @@
   },
   "next": [
     {
-      "url": "/114",
-      "path": "/114",
-      "title": "쿠니오군의 돗지볼이다 전원집합!",
-      "date": "2026.11.29",
-      "analysis": 100,
-      "translation": 67,
-      "review": 0,
-      "average": 56,
-      "platform": "sfc",
-      "test": "pending",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FFEl9E%2FdJMcaiTlYW4%2FAAAAAAAAAAAAAAAAAAAAAFHi8U5Tuh9bNhHKWMn6nTBJCF8MsKNPx6hroR7hOgRN%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D8b1u7FFFNQIiuM6xDXCAjApiyi8%253D"
-    },
-    {
       "url": "/72",
       "path": "/72",
       "title": "싸움대장 2",
@@ -600,6 +587,19 @@
       "platform": "fc",
       "test": "complete",
       "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FL82Sc%2FdJMcadEatLY%2FAAAAAAAAAAAAAAAAAAAAADvyQF1h8W00ePpTuCYd89u4oJVoXcVpCyMHiEwwkDNz%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D860iS8oDCRwsQmdgGG9598g2GRo%253D"
+    },
+    {
+      "url": "/114",
+      "path": "/114",
+      "title": "쿠니오군의 돗지볼이다 전원집합!",
+      "date": "2026.11.29",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "sfc",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FFEl9E%2FdJMcaiTlYW4%2FAAAAAAAAAAAAAAAAAAAAAFHi8U5Tuh9bNhHKWMn6nTBJCF8MsKNPx6hroR7hOgRN%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D8b1u7FFFNQIiuM6xDXCAjApiyi8%253D"
     },
     {
       "url": "/100",
@@ -915,8 +915,8 @@
     }
   ],
   "nextSummary": {
-    "active": 3,
-    "complete": 26,
+    "active": 2,
+    "complete": 27,
     "total": 29
   },
   "history": [
