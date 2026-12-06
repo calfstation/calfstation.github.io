@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T01:13:08+09:00",
+  "generatedAt": "2026-12-07T05:57:33+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,20 +18,20 @@
   ],
   "friends": [
     {
+      "name": "시에라",
+      "text": "모모타로 감사합니다^^ 실기 완벽하구요 정말 감사합니다 어릴때 게임월드로 보면서 상상했던 게임인데 덕분에 제컬렉션에 등록했네요 이제 천외마경2 하나남았네요 감사합니다 근데 공작왕은 나이들어하니 어렵내요 ㅋㅋ",
+      "link": "/guestbook",
+      "commentId": "",
+      "kind": "guestbook",
+      "time": 1796585520.0
+    },
+    {
       "name": "리키",
       "text": "선생님 ㄷㄷ 이런거는 어떻게 만드시는건가요? 대단하시네요",
       "link": "/119",
       "commentId": "comment24023641",
       "kind": "comment",
       "time": 1796392620
-    },
-    {
-      "name": "일개겜돌이",
-      "text": "오...이게?? 저 이거 온달 장군으로 플레이 했었습니다 ㅋㅋㅋㅋ ㄱㅅ ⋯",
-      "link": "/108",
-      "commentId": "comment24022487",
-      "kind": "comment",
-      "time": 1796223600
     }
   ],
   "recentCommentBackup": [
@@ -65,7 +65,7 @@
       "url": "/124",
       "path": "/124",
       "title": "모모타로 활극",
-      "date": "23:14:40",
+      "date": "2026.12.06",
       "subtitle": "모모타로 활극",
       "displayTitle": "모모타로활극 한글패치"
     },
@@ -73,7 +73,7 @@
       "url": "/123",
       "path": "/123",
       "title": "쿠니오군의 피구다 전원집합!",
-      "date": "08:41:52",
+      "date": "2026.12.06",
       "subtitle": "쿠니오군의 피구다 전원집합!",
       "displayTitle": "열혈피구 전원집합! 한글패치"
     },
@@ -81,7 +81,7 @@
       "url": "/122",
       "path": "/122",
       "title": "다운타운 열혈행진곡 가자! 대운동회",
-      "date": "08:41:48",
+      "date": "2026.12.06",
       "subtitle": "다운타운 열혈행진곡 가자! 대운동회",
       "displayTitle": "열혈행진곡 한글패치"
     }
@@ -91,7 +91,7 @@
       "url": "/124",
       "path": "/124",
       "title": "모모타로 활극",
-      "date": "23:14:40",
+      "date": "2026.12.06",
       "image": "https://calfstation.github.io/screenshots/momotarou-katsugeki/cover.png",
       "platform": "PCE / PC 엔진",
       "platformCode": "pce",
@@ -103,7 +103,7 @@
       "url": "/123",
       "path": "/123",
       "title": "쿠니오군의 피구다 전원집합!",
-      "date": "08:41:52",
+      "date": "2026.12.06",
       "image": "https://calfstation.github.io/screenshots/kunio-kun-no-dodge-ball-da-yo-zenin-shuugou/cover.png",
       "platform": "SFC / 슈퍼 패미컴",
       "platformCode": "sfc",
@@ -115,7 +115,7 @@
       "url": "/122",
       "path": "/122",
       "title": "다운타운 열혈행진곡 가자! 대운동회",
-      "date": "08:41:48",
+      "date": "2026.12.06",
       "image": "https://calfstation.github.io/screenshots/jp-clean-original-do-not-modify/cover.png",
       "platform": "FC / 패미컴",
       "platformCode": "fc",
