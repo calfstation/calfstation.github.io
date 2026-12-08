@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T21:27:33+09:00",
+  "generatedAt": "2026-12-09T08:45:20+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,30 +18,46 @@
   ],
   "friends": [
     {
-      "name": "힉",
-      "text": "아니 선생님 이것은 무엇인가요? ㄷㄷㄷ",
-      "link": "/119",
-      "commentId": "comment24025423",
+      "name": "농부맨",
+      "text": "감사합니다!",
+      "link": "/115",
+      "commentId": "comment24026301",
       "kind": "comment",
-      "time": 1796645580
+      "time": 1796771160
     },
     {
-      "name": "시에라",
-      "text": "모모타로 감사합니다^^ 실기 완벽하구요 정말 감사합니다 어릴때 게임월드로 보면서 상상했던 게임인데 덕분에 제컬렉션에 등록했네요 이제 천외마경2 하나남았네요 감사합니다 근데 공작왕은 나이들어하니 어렵내요 ㅋㅋ",
-      "link": "/guestbook",
-      "commentId": "",
-      "kind": "guestbook",
-      "time": 1796585520.0
+      "name": "농부맨",
+      "text": "감사합니다!!",
+      "link": "/116",
+      "commentId": "comment24026297",
+      "kind": "comment",
+      "time": 1796771040
     }
   ],
   "recentCommentBackup": [
     {
+      "name": "농부맨",
+      "text": "감사합니다!",
+      "link": "/115",
+      "commentId": "comment24026301",
+      "kind": "comment",
+      "time": 1796771160
+    },
+    {
+      "name": "농부맨",
+      "text": "감사합니다!!",
+      "link": "/116",
+      "commentId": "comment24026297",
+      "kind": "comment",
+      "time": 1796771040
+    },
+    {
       "name": "힉",
       "text": "아니 선생님 이것은 무엇인가요? ㄷㄷㄷ",
       "link": "/119",
       "commentId": "comment24025423",
       "kind": "comment",
-      "time": 1796645580
+      "time": 1796569200
     },
     {
       "name": "리키",
@@ -56,14 +72,6 @@
       "text": "오...이게?? 저 이거 온달 장군으로 플레이 했었습니다 ㅋㅋㅋㅋ ㄱㅅ ⋯",
       "link": "/108",
       "commentId": "comment24022487",
-      "kind": "comment",
-      "time": 1796223600
-    },
-    {
-      "name": "일개겜돌이",
-      "text": "으아...너무 감동입니다. 개쩌네요... 저장기능까지... 추억이 되살아⋯",
-      "link": "/116",
-      "commentId": "comment24022486",
       "kind": "comment",
       "time": 1796223600
     }
