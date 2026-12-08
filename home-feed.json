@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-07T21:00:37+09:00",
+  "generatedAt": "2026-12-08T10:49:36+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,12 +18,30 @@
   ],
   "friends": [
     {
+      "name": "힉",
+      "text": "아니 선생님 이것은 무엇인가요? ㄷㄷㄷ",
+      "link": "/119",
+      "commentId": "comment24025423",
+      "kind": "comment",
+      "time": 1796645580
+    },
+    {
       "name": "시에라",
       "text": "모모타로 감사합니다^^ 실기 완벽하구요 정말 감사합니다 어릴때 게임월드로 보면서 상상했던 게임인데 덕분에 제컬렉션에 등록했네요 이제 천외마경2 하나남았네요 감사합니다 근데 공작왕은 나이들어하니 어렵내요 ㅋㅋ",
       "link": "/guestbook",
       "commentId": "",
       "kind": "guestbook",
       "time": 1796585520.0
+    }
+  ],
+  "recentCommentBackup": [
+    {
+      "name": "힉",
+      "text": "아니 선생님 이것은 무엇인가요? ㄷㄷㄷ",
+      "link": "/119",
+      "commentId": "comment24025423",
+      "kind": "comment",
+      "time": 1796645580
     },
     {
       "name": "리키",
@@ -31,17 +49,7 @@
       "link": "/119",
       "commentId": "comment24023641",
       "kind": "comment",
-      "time": 1796392620
-    }
-  ],
-  "recentCommentBackup": [
-    {
-      "name": "리키",
-      "text": "선생님 ㄷㄷ 이런거는 어떻게 만드시는건가요? 대단하시네요",
-      "link": "/119",
-      "commentId": "comment24023641",
-      "kind": "comment",
-      "time": 1796392620
+      "time": 1796310000
     },
     {
       "name": "일개겜돌이",
