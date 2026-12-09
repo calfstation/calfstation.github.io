@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T17:02:50+09:00",
+  "generatedAt": "2026-12-10T08:22:18+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -23,7 +23,7 @@
       "link": "/115",
       "commentId": "comment24026301",
       "kind": "comment",
-      "time": 1796771160
+      "time": 1796857560
     },
     {
       "name": "농부맨",
@@ -31,7 +31,7 @@
       "link": "/116",
       "commentId": "comment24026297",
       "kind": "comment",
-      "time": 1796771040
+      "time": 1796857440
     }
   ],
   "recentCommentBackup": [
@@ -41,7 +41,7 @@
       "link": "/115",
       "commentId": "comment24026301",
       "kind": "comment",
-      "time": 1796771160
+      "time": 1796857560
     },
     {
       "name": "농부맨",
@@ -49,7 +49,7 @@
       "link": "/116",
       "commentId": "comment24026297",
       "kind": "comment",
-      "time": 1796771040
+      "time": 1796857440
     },
     {
       "name": "힉",
@@ -66,14 +66,6 @@
       "commentId": "comment24023641",
       "kind": "comment",
       "time": 1796310000
-    },
-    {
-      "name": "일개겜돌이",
-      "text": "오...이게?? 저 이거 온달 장군으로 플레이 했었습니다 ㅋㅋㅋㅋ ㄱㅅ ⋯",
-      "link": "/108",
-      "commentId": "comment24022487",
-      "kind": "comment",
-      "time": 1796223600
     }
   ],
   "patch": [
