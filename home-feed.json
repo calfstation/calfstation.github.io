@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T20:24:02+09:00",
+  "generatedAt": "2026-12-11T13:34:25+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -58,14 +58,6 @@
       "commentId": "comment24025423",
       "kind": "comment",
       "time": 1796569200
-    },
-    {
-      "name": "리키",
-      "text": "선생님 ㄷㄷ 이런거는 어떻게 만드시는건가요? 대단하시네요",
-      "link": "/119",
-      "commentId": "comment24023641",
-      "kind": "comment",
-      "time": 1796310000
     }
   ],
   "patch": [
