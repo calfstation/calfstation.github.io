@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T20:17:28+09:00",
+  "generatedAt": "2026-12-13T12:03:20+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -924,7 +924,7 @@
       "url": "/125",
       "path": "/125",
       "title": "열혈물어 확장팩 제작기 - PAGE 2",
-      "date": "00:05:22",
+      "date": "2026.12.12",
       "displayTitle": "열혈물어 확장팩 제작기 - PAGE 2",
       "subtitle": "열혈물어 한글화 작업기 2"
     },
