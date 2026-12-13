@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T12:03:20+09:00",
+  "generatedAt": "2026-12-14T02:27:39+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -50,14 +50,6 @@
       "commentId": "comment24026297",
       "kind": "comment",
       "time": 1796857440
-    },
-    {
-      "name": "힉",
-      "text": "아니 선생님 이것은 무엇인가요? ㄷㄷㄷ",
-      "link": "/119",
-      "commentId": "comment24025423",
-      "kind": "comment",
-      "time": 1796569200
     }
   ],
   "patch": [
