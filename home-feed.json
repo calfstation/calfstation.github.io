@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T12:37:04+09:00",
+  "generatedAt": "2026-12-16T08:50:56+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -19,37 +19,37 @@
   "friends": [
     {
       "name": "농부맨",
-      "text": "감사합니다!",
-      "link": "/115",
-      "commentId": "comment24026301",
+      "text": "감사합니다! 열혈 돗지볼은 게임보이 합팩 단골이어서 게임보이로 주로 많이⋯",
+      "link": "/123",
+      "commentId": "comment24031382",
       "kind": "comment",
-      "time": 1796857560
+      "time": 1797332460
     },
     {
       "name": "농부맨",
-      "text": "감사합니다!!",
-      "link": "/116",
-      "commentId": "comment24026297",
+      "text": "감사합니다!",
+      "link": "/122",
+      "commentId": "comment24031380",
       "kind": "comment",
-      "time": 1796857440
+      "time": 1797332280
     }
   ],
   "recentCommentBackup": [
     {
       "name": "농부맨",
-      "text": "감사합니다!",
-      "link": "/115",
-      "commentId": "comment24026301",
+      "text": "감사합니다! 열혈 돗지볼은 게임보이 합팩 단골이어서 게임보이로 주로 많이⋯",
+      "link": "/123",
+      "commentId": "comment24031382",
       "kind": "comment",
-      "time": 1796857560
+      "time": 1797332460
     },
     {
       "name": "농부맨",
-      "text": "감사합니다!!",
-      "link": "/116",
-      "commentId": "comment24026297",
+      "text": "감사합니다!",
+      "link": "/122",
+      "commentId": "comment24031380",
       "kind": "comment",
-      "time": 1796857440
+      "time": 1797332280
     }
   ],
   "patch": [
