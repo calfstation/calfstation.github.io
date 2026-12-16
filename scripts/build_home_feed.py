@@ -30,6 +30,8 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+import release_downloads
+
 BASE = "https://calfstation.tistory.com"
 OUT = Path(__file__).resolve().parents[1] / "home-feed.json"
 
@@ -277,6 +279,9 @@ def enrich_patch_archive(post: dict) -> dict:
         soup = fetch_soup(urljoin(BASE, post["url"]))
 
         block = soup.select_one(".calf-patch-auto")
+        series = release_downloads.detect_series(soup)
+        if series:
+            result["releaseSeries"] = series
         declared = clean(
             (
                 block.get("data-platform-code")
@@ -908,6 +913,7 @@ def main() -> None:
         # 한글화 카테고리 전체 즉시 렌더용.
         "patchArchive": patch_archive,
         "patchSummary": patch_summary,
+        "releaseDownloads": release_downloads.snapshot(patch_archive, previous_feed),
 
         # NEXT 첫 진입에서 사용하는 진행 중 프로젝트만.
         "next": next_active_posts,

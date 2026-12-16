@@ -6,6 +6,7 @@
    /items.json (currently imported array model).
  - While Firebase is unavailable, displays the owner's 25 baseline estimates;
    no visitor count / patch success is incremented by this display script.
+ - Release ZIP totals are separate from the web patcher and Firebase counters.
  - No SDK, realtime connection, cookie, or write request.
 */
 (function () {
@@ -57,6 +58,40 @@
     else Object.keys(src).forEach(function (key) { put(src[key], key); });
     return Object.keys(result).length ? result : null;
   }
+  // A null ZIP total means no published ZIP yet. Do not show Firebase's zero.
+  var zipTotals = Object.assign(Object.create(null), {'81': 4789, '126': null});
+  var zipKey = 'calf-release-totals-v1';
+  function useZipTotals(rows) {
+    if (!rows || typeof rows !== 'object') return;
+    Object.keys(rows).forEach(function (id) {
+      if (!/^[1-9][0-9]*$/.test(id) || !rows[id]) return;
+      var total = rows[id].total;
+      if (total === null && !(id in zipTotals)) zipTotals[id] = null;
+      if (Number.isSafeInteger(total) && total >= 0) {
+        zipTotals[id] = Math.max(zipTotals[id] || 0, total);
+      }
+    });
+  }
+  function readZipTotals() {
+    try { useZipTotals(JSON.parse(sessionStorage.getItem(zipKey))); } catch (_) {}
+    var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 6000) : null;
+    fetch('https://calfstation.github.io/home-feed.json', {
+      cache: 'no-cache', credentials: 'omit', signal: ctrl ? ctrl.signal : undefined
+    }).then(function (response) {
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      return response.json();
+    }).then(function (feed) {
+      if (!feed.releaseDownloads) return;
+      useZipTotals(feed.releaseDownloads);
+      var saved = {};
+      Object.keys(zipTotals).forEach(function (id) { saved[id] = {total: zipTotals[id]}; });
+      try { sessionStorage.setItem(zipKey, JSON.stringify(saved)); } catch (_) {}
+      schedulePaint();
+    }).catch(function (err) {
+      console.warn('[CALF ZIP] 통계 조회 실패, 기존 표시 유지', err);
+    }).finally(function () { if (timer !== null) clearTimeout(timer); });
+  }
   function cardId(link) {
     if (!link) return '';
     try {
@@ -70,18 +105,28 @@
     if (!host || !host.isConnected) return;
     host.querySelectorAll('a.calf-next-completed-card[href]').forEach(function (link) {
       var id = cardId(link);
-      if (!id || !Object.prototype.hasOwnProperty.call(counts, id)) return;
+      var zip = id in zipTotals;
+      if (!id || (!zip && !Object.prototype.hasOwnProperty.call(counts, id))) return;
       var line = link.querySelector('.calf-next-completed-meta');
       if (!line) return;
       var el = line.querySelector('[data-calf-patch-total-v3]');
+      if (zip && zipTotals[id] === null) {
+        if (el) el.remove();
+        return;
+      }
       if (!el) {
         el = document.createElement('span');
         el.setAttribute('data-calf-patch-total-v3', '');
         el.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;margin-left:auto;padding:3px 7px;color:#fff;background:var(--red,#b22222);border:2px solid var(--gold,#d4af37);font-size:11px;font-weight:700;line-height:1.15;white-space:nowrap;flex-shrink:0;text-shadow:1px 1px 0 #000;box-shadow:1px 1px 0 rgba(0,0,0,.16)';
-        el.title = '🎮 PRESS START! 추억의 플레이는 계속된다.';
         line.appendChild(el);
       }
-      var text = '누적 패치 ' + counts[id].toLocaleString('ko-KR') + '회';
+      if (zip && line.style.flexWrap !== 'wrap') line.style.flexWrap = 'wrap';
+      var hint = zip
+        ? (id === '81' ? '기존 추정치 4,789회 + 전환 후 ZIP 다운로드 수' : 'GitHub에서 ZIP을 내려받은 횟수 (업데이트 포함)')
+        : '🎮 PRESS START! 추억의 플레이는 계속된다.';
+      if (el.title !== hint) el.title = hint;
+      var text = (zip ? '누적 다운로드 ' : '누적 패치 ') +
+        (zip ? zipTotals[id] : counts[id]).toLocaleString('ko-KR') + '회';
       if (el.textContent !== text) el.textContent = text;
     });
   }
@@ -147,6 +192,7 @@
       diagnostic.status = 'archive-host-not-found';
       return; // No background Firebase request without a real archive host.
     }
+    readZipTotals();
     // Baseline appears after core archive renderer's first paint, independent of network.
     schedulePaint();
     observer = new MutationObserver(function (mutations) {
