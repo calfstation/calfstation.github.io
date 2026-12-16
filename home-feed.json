@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T19:21:25+09:00",
+  "generatedAt": "2026-12-17T01:36:59+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,24 +18,32 @@
   ],
   "friends": [
     {
+      "name": "insight31529",
+      "text": "감사합니다! 덕분에 열혈시리즈에 다시금 빠져볼수있곘네요 ㅠ",
+      "link": "/39",
+      "commentId": "comment24032220",
+      "kind": "comment",
+      "time": 1797417420
+    },
+    {
       "name": "ㅁㅁ",
       "text": "디버그 모드는 최근에 발견된 이건가요? https://i486.mods.⋯",
       "link": "/124",
       "commentId": "comment24031851",
       "kind": "comment",
       "time": 1797392760
-    },
-    {
-      "name": "농부맨",
-      "text": "감사합니다! 열혈 돗지볼은 게임보이 합팩 단골이어서 게임보이로 주로 많이⋯",
-      "link": "/123",
-      "commentId": "comment24031382",
-      "kind": "comment",
-      "time": 1797332460
     }
   ],
   "recentCommentBackup": [
     {
+      "name": "insight31529",
+      "text": "감사합니다! 덕분에 열혈시리즈에 다시금 빠져볼수있곘네요 ㅠ",
+      "link": "/39",
+      "commentId": "comment24032220",
+      "kind": "comment",
+      "time": 1797417420
+    },
+    {
       "name": "ㅁㅁ",
       "text": "디버그 모드는 최근에 발견된 이건가요? https://i486.mods.⋯",
       "link": "/124",
@@ -49,7 +57,7 @@
       "link": "/123",
       "commentId": "comment24031382",
       "kind": "comment",
-      "time": 1797332460
+      "time": 1797260400
     },
     {
       "name": "농부맨",
@@ -57,7 +65,7 @@
       "link": "/122",
       "commentId": "comment24031380",
       "kind": "comment",
-      "time": 1797332280
+      "time": 1797260400
     }
   ],
   "patch": [
