@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T05:00:13+09:00",
+  "generatedAt": "2026-12-17T08:23:42+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -540,6 +540,24 @@
         "count": 5
       }
     ]
+  },
+  "releaseDownloads": {
+    "81": {
+      "series": "kuro-no-ken",
+      "assets": {
+        "664179046": 890,
+        "680478905": 539,
+        "680481021": 8,
+        "781686360": 383,
+        "781686447": 3
+      },
+      "total": 4790
+    },
+    "126": {
+      "series": "kb2",
+      "assets": {},
+      "total": null
+    }
   },
   "next": [
     {
