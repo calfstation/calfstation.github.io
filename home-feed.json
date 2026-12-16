@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T01:36:59+09:00",
+  "generatedAt": "2026-12-17T02:46:49+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -543,19 +543,6 @@
   },
   "next": [
     {
-      "url": "/72",
-      "path": "/72",
-      "title": "싸움대장 2",
-      "date": "2026.10.11",
-      "analysis": 100,
-      "translation": 100,
-      "review": 100,
-      "average": 100,
-      "platform": "ps2",
-      "test": "progress",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FldPXH%2FdJMcacdN7EI%2FAAAAAAAAAAAAAAAAAAAAALkxpUh_GE41gFxmid6gKNAfefQrIx5p2V3b469NcaQJ%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dra%252Be9gbkT%252FgFgWPcVsivGXsPLBk%253D"
-    },
-    {
       "url": "/14",
       "path": "/14",
       "title": "캡틴 츠바사 V ~패자의 칭호 캄피오네~",
@@ -712,6 +699,19 @@
       "platform": "fc",
       "test": "complete",
       "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FS4Cv2%2FdJMcag1uLMW%2FAAAAAAAAAAAAAAAAAAAAABfBX8fSMfXWKHf1P2PvVgn4ZP91bQXnSr2SG-8Tcj9_%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DnrmW88uc4hYUvmsU3jsIis%252F4BJE%253D"
+    },
+    {
+      "url": "/72",
+      "path": "/72",
+      "title": "싸움대장 2",
+      "date": "2026.10.11",
+      "analysis": 100,
+      "translation": 100,
+      "review": 100,
+      "average": 100,
+      "platform": "ps2",
+      "test": "complete",
+      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FldPXH%2FdJMcacdN7EI%2FAAAAAAAAAAAAAAAAAAAAALkxpUh_GE41gFxmid6gKNAfefQrIx5p2V3b469NcaQJ%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dra%252Be9gbkT%252FgFgWPcVsivGXsPLBk%253D"
     },
     {
       "url": "/70",
@@ -923,8 +923,8 @@
     }
   ],
   "nextSummary": {
-    "active": 2,
-    "complete": 27,
+    "active": 1,
+    "complete": 28,
     "total": 29
   },
   "history": [
