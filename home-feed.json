@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T16:31:27+09:00",
+  "generatedAt": "2026-12-17T20:20:09+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,30 +18,38 @@
   ],
   "friends": [
     {
+      "name": "d",
+      "text": "와...지렸다 완벽한글화...",
+      "link": "/126",
+      "commentId": "comment24033372",
+      "kind": "comment",
+      "time": 1797504720
+    },
+    {
       "name": "insight31529",
       "text": "감사합니다! 덕분에 열혈시리즈에 다시금 빠져볼수있곘네요 ㅠ",
       "link": "/39",
       "commentId": "comment24032220",
-      "kind": "comment",
-      "time": 1797417420
-    },
-    {
-      "name": "ㅁㅁ",
-      "text": "디버그 모드는 최근에 발견된 이건가요? https://i486.mods.⋯",
-      "link": "/124",
-      "commentId": "comment24031851",
       "kind": "comment",
       "time": 1797346800
     }
   ],
   "recentCommentBackup": [
     {
+      "name": "d",
+      "text": "와...지렸다 완벽한글화...",
+      "link": "/126",
+      "commentId": "comment24033372",
+      "kind": "comment",
+      "time": 1797504720
+    },
+    {
       "name": "insight31529",
       "text": "감사합니다! 덕분에 열혈시리즈에 다시금 빠져볼수있곘네요 ㅠ",
       "link": "/39",
       "commentId": "comment24032220",
       "kind": "comment",
-      "time": 1797417420
+      "time": 1797346800
     },
     {
       "name": "ㅁㅁ",
@@ -75,7 +83,7 @@
       "title": "싸움대장 2: 풀 스로틀",
       "date": "01:10:59",
       "subtitle": "싸움대장 2: 풀 스로틀",
-      "displayTitle": "싸움대장 2: 풀 스로틀"
+      "displayTitle": "싸움대장 2 한글패치"
     },
     {
       "url": "/124",
@@ -106,7 +114,7 @@
       "platformCode": "ps2",
       "platformLabel": "플레이스테이션 2",
       "platformShort": "ps2",
-      "displayTitle": "싸움대장 2: 풀 스로틀"
+      "displayTitle": "싸움대장 2 한글패치"
     },
     {
       "url": "/124",
@@ -576,9 +584,9 @@
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 54
+        "894092650": 116
       },
-      "total": 54
+      "total": 116
     }
   },
   "next": [
