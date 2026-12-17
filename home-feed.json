@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T08:36:48+09:00",
+  "generatedAt": "2026-12-17T14:48:19+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
+    {
+      "url": "/127",
+      "path": "/127",
+      "title": "감기 조심하세요~",
+      "date": "14:47:35"
+    },
     {
       "url": "/111",
       "path": "/111",
       "title": "싸움대장 2 배포 준비 중",
       "date": "2026.11.25"
-    },
-    {
-      "url": "/106",
-      "path": "/106",
-      "title": "비밀상점이 찾아옵니다....",
-      "date": "2026.11.21"
     }
   ],
   "friends": [
@@ -31,7 +31,7 @@
       "link": "/124",
       "commentId": "comment24031851",
       "kind": "comment",
-      "time": 1797392760
+      "time": 1797346800
     }
   ],
   "recentCommentBackup": [
@@ -49,7 +49,7 @@
       "link": "/124",
       "commentId": "comment24031851",
       "kind": "comment",
-      "time": 1797392760
+      "time": 1797346800
     },
     {
       "name": "농부맨",
@@ -70,6 +70,14 @@
   ],
   "patch": [
     {
+      "url": "/126",
+      "path": "/126",
+      "title": "싸움대장 2: 풀 스로틀",
+      "date": "01:10:59",
+      "subtitle": "싸움대장 2: 풀 스로틀",
+      "displayTitle": "싸움대장 2: 풀 스로틀"
+    },
+    {
       "url": "/124",
       "path": "/124",
       "title": "모모타로 활극",
@@ -84,17 +92,22 @@
       "date": "2026.12.06",
       "subtitle": "쿠니오군의 피구다 전원집합!",
       "displayTitle": "열혈피구 전원집합! 한글패치"
-    },
-    {
-      "url": "/122",
-      "path": "/122",
-      "title": "다운타운 열혈행진곡 가자! 대운동회",
-      "date": "2026.12.06",
-      "subtitle": "다운타운 열혈행진곡 가자! 대운동회",
-      "displayTitle": "열혈행진곡 한글패치"
     }
   ],
   "patchArchive": [
+    {
+      "url": "/126",
+      "path": "/126",
+      "title": "싸움대장 2: 풀 스로틀",
+      "date": "01:10:59",
+      "releaseSeries": "kb2",
+      "image": "https://calfstation.github.io/screenshots/kenka-bancho-2/street/KB2_COVER.webp",
+      "platform": "ps2",
+      "platformCode": "ps2",
+      "platformLabel": "플레이스테이션 2",
+      "platformShort": "ps2",
+      "displayTitle": "싸움대장 2: 풀 스로틀"
+    },
     {
       "url": "/124",
       "path": "/124",
@@ -493,8 +506,9 @@
     }
   ],
   "patchSummary": {
-    "total": 33,
+    "total": 34,
     "byPlatform": {
+      "ps2": 1,
       "pce": 1,
       "sfc": 4,
       "fc": 19,
@@ -503,6 +517,12 @@
       "gb": 5
     },
     "platforms": [
+      {
+        "code": "ps2",
+        "label": "플레이스테이션 2",
+        "short": "ps2",
+        "count": 1
+      },
       {
         "code": "pce",
         "label": "PC 엔진",
@@ -548,15 +568,17 @@
         "664179046": 890,
         "680478905": 539,
         "680481021": 8,
-        "781686360": 384,
+        "781686360": 385,
         "781686447": 3
       },
-      "total": 4791
+      "total": 4792
     },
     "126": {
       "series": "kb2",
-      "assets": {},
-      "total": null
+      "assets": {
+        "894092650": 1
+      },
+      "total": 1
     }
   },
   "next": [
