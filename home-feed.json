@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T23:35:31+09:00",
+  "generatedAt": "2026-12-18T04:21:45+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
       "url": "/127",
       "path": "/127",
       "title": "감기 조심하세요~",
-      "date": "14:47:35"
+      "date": "2026.12.17"
     },
     {
       "url": "/111",
@@ -81,7 +81,7 @@
       "url": "/126",
       "path": "/126",
       "title": "싸움대장 2: 풀 스로틀",
-      "date": "01:10:59",
+      "date": "2026.12.17",
       "subtitle": "싸움대장 2: 풀 스로틀",
       "displayTitle": "싸움대장 2 한글패치"
     },
@@ -107,7 +107,7 @@
       "url": "/126",
       "path": "/126",
       "title": "싸움대장 2: 풀 스로틀",
-      "date": "01:10:59",
+      "date": "2026.12.17",
       "releaseSeries": "kb2",
       "image": "https://calfstation.github.io/screenshots/kenka-bancho-2/street/KB2_COVER.webp",
       "platform": "ps2",
@@ -576,17 +576,17 @@
         "664179046": 890,
         "680478905": 539,
         "680481021": 8,
-        "781686360": 389,
+        "781686360": 390,
         "781686447": 3
       },
-      "total": 4796
+      "total": 4797
     },
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 209
+        "894092650": 243
       },
-      "total": 209
+      "total": 243
     }
   },
   "next": [
