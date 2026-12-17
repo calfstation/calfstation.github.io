@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T20:20:09+09:00",
+  "generatedAt": "2026-12-17T23:35:31+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,23 +18,31 @@
   ],
   "friends": [
     {
+      "name": "JJB",
+      "text": "와 선생님 대단하십니다 너무 기대되네요 😍",
+      "link": "/125",
+      "commentId": "comment24033488",
+      "kind": "comment",
+      "time": 1797512220
+    },
+    {
       "name": "d",
       "text": "와...지렸다 완벽한글화...",
       "link": "/126",
       "commentId": "comment24033372",
       "kind": "comment",
       "time": 1797504720
-    },
-    {
-      "name": "insight31529",
-      "text": "감사합니다! 덕분에 열혈시리즈에 다시금 빠져볼수있곘네요 ㅠ",
-      "link": "/39",
-      "commentId": "comment24032220",
-      "kind": "comment",
-      "time": 1797346800
     }
   ],
   "recentCommentBackup": [
+    {
+      "name": "JJB",
+      "text": "와 선생님 대단하십니다 너무 기대되네요 😍",
+      "link": "/125",
+      "commentId": "comment24033488",
+      "kind": "comment",
+      "time": 1797512220
+    },
     {
       "name": "d",
       "text": "와...지렸다 완벽한글화...",
@@ -64,14 +72,6 @@
       "text": "감사합니다! 열혈 돗지볼은 게임보이 합팩 단골이어서 게임보이로 주로 많이⋯",
       "link": "/123",
       "commentId": "comment24031382",
-      "kind": "comment",
-      "time": 1797260400
-    },
-    {
-      "name": "농부맨",
-      "text": "감사합니다!",
-      "link": "/122",
-      "commentId": "comment24031380",
       "kind": "comment",
       "time": 1797260400
     }
@@ -576,17 +576,17 @@
         "664179046": 890,
         "680478905": 539,
         "680481021": 8,
-        "781686360": 388,
+        "781686360": 389,
         "781686447": 3
       },
-      "total": 4795
+      "total": 4796
     },
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 116
+        "894092650": 209
       },
-      "total": 116
+      "total": 209
     }
   },
   "next": [
