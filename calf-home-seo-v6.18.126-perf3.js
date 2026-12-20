@@ -290,43 +290,55 @@
         gba: { label: '게임보이 어드밴스', short: 'GBA', search: ['게임보이 어드밴스','GBA','Game Boy Advance'] },
         nds: { label: '닌텐도 DS', short: 'NDS', search: ['닌텐도 DS','NDS','Nintendo DS'] },
         ps1: { label: '플레이스테이션', short: 'PS1', search: ['플레이스테이션','PS1','PlayStation'] },
-        ps2: { label: '플레이스테이션 2', short: 'PS2', search: ['플레이스테이션 2','플레이스테이션2','PS2','PlayStation 2','PlayStation2'] }
+        ps2: { label: '플레이스테이션 2', short: 'PS2', search: ['플레이스테이션 2','플레이스테이션2','PS2','PlayStation 2','PlayStation2'] },
+        psp: { label: '플레이스테이션 포터블', short: 'PSP', search: ['플레이스테이션 포터블','PSP','PlayStation Portable'] },
+        sat: { label: '세가 새턴', short: 'SAT', search: ['세가 새턴','SAT','Sega Saturn','Saturn','새턴'] },
+        '3ds': { label: '닌텐도 3DS', short: '3DS', search: ['닌텐도 3DS','3DS','Nintendo 3DS'] },
+        gg: { label: '게임 기어', short: 'GG', search: ['게임 기어','GG','Game Gear','Sega Game Gear'] },
+        n64: { label: '닌텐도 64', short: 'N64', search: ['닌텐도 64','N64','Nintendo 64'] },
+        gc: { label: '게임큐브', short: 'GC', search: ['게임큐브','GC','GameCube','Nintendo GameCube','닌텐도 게임큐브'] },
+        wii: { label: 'Wii', short: 'Wii', search: ['Wii','Nintendo Wii','닌텐도 위','닌텐도 Wii'] },
+        dc: { label: '드림캐스트', short: 'DC', search: ['드림캐스트','DC','Dreamcast','Sega Dreamcast'] },
+        ng: { label: '네오지오', short: 'NG', search: ['네오지오','NG','Neo Geo'] },
+        ngp: { label: '네오지오 포켓', short: 'NGP', search: ['네오지오 포켓','NGP','Neo Geo Pocket'] },
+        ngpc: { label: '네오지오 포켓 컬러', short: 'NGPC', search: ['네오지오 포켓 컬러','NGPC','Neo Geo Pocket Color'] },
+        ws: { label: '원더스완', short: 'WS', search: ['원더스완','WS','WonderSwan'] },
+        wsc: { label: '원더스완 컬러', short: 'WSC', search: ['원더스완 컬러','WSC','WonderSwan Color'] }
       };
 
       function normalizeSeoPlatformCode(value) {
-        const raw = plainText(value).toLowerCase();
-        const compact = raw.replace(/[\s._\-/]+/g, '');
-        if (!raw) return '';
-        if (compact === 'fc' || compact === 'famicom' || raw.includes('패미컴') || raw.includes('family computer')) return 'fc';
-        if (compact === 'sfc' || compact === 'snes' || compact === 'superfamicom' || raw.includes('슈퍼패미컴') || raw.includes('슈퍼 패미컴')) return 'sfc';
-        if (compact === 'md' || compact === 'megadrive' || raw.includes('메가드라이브') || raw.includes('메가 드라이브')) return 'md';
-        if (compact === 'sms' || raw.includes('마스터 시스템') || raw.includes('master system')) return 'sms';
-        if (compact === 'pce' || compact === 'pcengine' || raw.includes('pc엔진') || raw.includes('pc 엔진')) return 'pce';
-        if (compact === 'gbc' || raw.includes('게임보이 컬러')) return 'gbc';
-        if (compact === 'gba' || raw.includes('게임보이 어드밴스')) return 'gba';
-        if (compact === 'gb' || raw === '게임보이' || raw.includes('game boy')) return 'gb';
-        if (compact === 'nds' || compact === 'ds' || raw.includes('닌텐도 ds')) return 'nds';
-        if (compact === 'ps2' || compact === 'playstation2' || compact === '플레이스테이션2') return 'ps2';
-        if (compact === 'ps1' || compact === 'psx' || raw.includes('플레이스테이션')) return 'ps1';
+        const aliases = {
+          familycomputer:'fc', nintendoentertainmentsystem:'fc',
+          supernintendo:'sfc', supernintendoentertainmentsystem:'sfc',
+          segagenesis:'md', segamegadrive:'md', segamastersystem:'sms',
+          playstation1:'ps1', '플레이스테이션1':'ps1',
+          ds:'nds', psx:'ps1', ss:'sat', ngc:'gc', gcn:'gc', n3ds:'3ds', '위':'wii'
+        };
+        const key = text => text.toLowerCase().replace(/[\s._-]+/g, '');
+        for (const part of plainText(value).split(/[\/／()（）]/)) {
+          const token = key(part);
+          if (!token) continue;
+          if (Object.prototype.hasOwnProperty.call(SEO_PLATFORM_META, token)) return token;
+          if (Object.prototype.hasOwnProperty.call(aliases, token)) return aliases[token];
+          for (const code of Object.keys(SEO_PLATFORM_META)) {
+            if (SEO_PLATFORM_META[code].search.some(name => key(name) === token)) return code;
+          }
+        }
         return '';
       }
 
       function seoPlatformFromNode(node) {
         if (!node) return null;
-        const code = normalizeSeoPlatformCode(
-          node.getAttribute('data-platform-code') ||
-          node.getAttribute('data-platform') ||
-          ''
-        );
-        return code && SEO_PLATFORM_META[code]
-          ? Object.assign({ code: code }, SEO_PLATFORM_META[code])
-          : null;
+        const code = normalizeSeoPlatformCode(node.getAttribute('data-platform-code')) ||
+          normalizeSeoPlatformCode(node.getAttribute('data-platform'));
+        return code ? Object.assign({ code: code }, SEO_PLATFORM_META[code]) : null;
       }
 
       function currentArticlePlatform() {
         const node = document.querySelector(
           '.calf-patch-auto[data-platform-code], ' +
           '.calf-patch-auto[data-platform], ' +
+          '.calf-next-project[data-platform-code], ' +
           '.calf-next-project[data-platform]'
         );
         return seoPlatformFromNode(node);
@@ -342,7 +354,7 @@
         if (already) return value;
 
         return trimDescription(
-          `${platform.label}(${platform.short})용 ${value}`
+          platform.label === platform.short ? `${platform.label}용 ${value}` : `${platform.label}(${platform.short})용 ${value}`
         );
       }
 
