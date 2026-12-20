@@ -289,7 +289,8 @@
         gbc: { label: '게임보이 컬러', short: 'GBC', search: ['게임보이 컬러','GBC','Game Boy Color'] },
         gba: { label: '게임보이 어드밴스', short: 'GBA', search: ['게임보이 어드밴스','GBA','Game Boy Advance'] },
         nds: { label: '닌텐도 DS', short: 'NDS', search: ['닌텐도 DS','NDS','Nintendo DS'] },
-        ps1: { label: '플레이스테이션', short: 'PS1', search: ['플레이스테이션','PS1','PlayStation'] }
+        ps1: { label: '플레이스테이션', short: 'PS1', search: ['플레이스테이션','PS1','PlayStation'] },
+        ps2: { label: '플레이스테이션 2', short: 'PS2', search: ['플레이스테이션 2','플레이스테이션2','PS2','PlayStation 2','PlayStation2'] }
       };
 
       function normalizeSeoPlatformCode(value) {
@@ -305,6 +306,7 @@
         if (compact === 'gba' || raw.includes('게임보이 어드밴스')) return 'gba';
         if (compact === 'gb' || raw === '게임보이' || raw.includes('game boy')) return 'gb';
         if (compact === 'nds' || compact === 'ds' || raw.includes('닌텐도 ds')) return 'nds';
+        if (compact === 'ps2' || compact === 'playstation2' || compact === '플레이스테이션2') return 'ps2';
         if (compact === 'ps1' || compact === 'psx' || raw.includes('플레이스테이션')) return 'ps1';
         return '';
       }
