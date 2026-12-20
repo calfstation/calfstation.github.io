@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T23:48:41+09:00",
+  "generatedAt": "2026-12-20T23:56:09+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -50,14 +50,6 @@
       "commentId": "comment24034775",
       "kind": "comment",
       "time": 1797606000
-    },
-    {
-      "name": "JJB",
-      "text": "와 선생님 대단하십니다 너무 기대되네요 😍",
-      "link": "/125",
-      "commentId": "comment24033488",
-      "kind": "comment",
-      "time": 1797433200
     }
   ],
   "patch": [
@@ -568,10 +560,10 @@
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 393,
-        "911064340": 1
+        "894092650": 395,
+        "911064340": 4
       },
-      "total": 394
+      "total": 399
     }
   },
   "next": [
