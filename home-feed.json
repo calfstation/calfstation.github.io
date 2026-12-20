@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T11:47:42+09:00",
+  "generatedAt": "2026-12-20T17:47:48+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,30 +18,38 @@
   ],
   "friends": [
     {
+      "name": "din5",
+      "text": "RetroArch + Mesen 으로 플레이하고 있어요. 필살기를 배우거⋯",
+      "link": "/39",
+      "commentId": "comment24036194",
+      "kind": "comment",
+      "time": 1797745260
+    },
+    {
       "name": "썸머",
       "text": "고생하셨어요. 재밌어 보입니다. 그냥 정발판이네요",
       "link": "/126",
       "commentId": "comment24034775",
       "kind": "comment",
-      "time": 1797635160
-    },
-    {
-      "name": "JJB",
-      "text": "와 선생님 대단하십니다 너무 기대되네요 😍",
-      "link": "/125",
-      "commentId": "comment24033488",
-      "kind": "comment",
-      "time": 1797433200
+      "time": 1797606000
     }
   ],
   "recentCommentBackup": [
     {
+      "name": "din5",
+      "text": "RetroArch + Mesen 으로 플레이하고 있어요. 필살기를 배우거⋯",
+      "link": "/39",
+      "commentId": "comment24036194",
+      "kind": "comment",
+      "time": 1797745260
+    },
+    {
       "name": "썸머",
       "text": "고생하셨어요. 재밌어 보입니다. 그냥 정발판이네요",
       "link": "/126",
       "commentId": "comment24034775",
       "kind": "comment",
-      "time": 1797635160
+      "time": 1797606000
     },
     {
       "name": "JJB",
@@ -50,30 +58,6 @@
       "commentId": "comment24033488",
       "kind": "comment",
       "time": 1797433200
-    },
-    {
-      "name": "d",
-      "text": "와...지렸다 완벽한글화...",
-      "link": "/126",
-      "commentId": "comment24033372",
-      "kind": "comment",
-      "time": 1797433200
-    },
-    {
-      "name": "insight31529",
-      "text": "감사합니다! 덕분에 열혈시리즈에 다시금 빠져볼수있곘네요 ㅠ",
-      "link": "/39",
-      "commentId": "comment24032220",
-      "kind": "comment",
-      "time": 1797346800
-    },
-    {
-      "name": "ㅁㅁ",
-      "text": "디버그 모드는 최근에 발견된 이건가요? https://i486.mods.⋯",
-      "link": "/124",
-      "commentId": "comment24031851",
-      "kind": "comment",
-      "time": 1797346800
     }
   ],
   "patch": [
@@ -574,19 +558,19 @@
       "series": "kuro-no-ken",
       "assets": {
         "664179046": 890,
-        "680478905": 539,
+        "680478905": 540,
         "680481021": 8,
-        "781686360": 396,
+        "781686360": 398,
         "781686447": 3
       },
-      "total": 4803
+      "total": 4806
     },
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 381
+        "894092650": 386
       },
-      "total": 381
+      "total": 386
     }
   },
   "next": [
