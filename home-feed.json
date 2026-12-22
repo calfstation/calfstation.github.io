@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T03:23:25+09:00",
+  "generatedAt": "2026-12-23T08:25:39+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -31,7 +31,7 @@
       "link": "/126",
       "commentId": "comment24038178",
       "kind": "comment",
-      "time": 1797891480
+      "time": 1797865200
     }
   ],
   "recentCommentBackup": [
@@ -49,7 +49,7 @@
       "link": "/126",
       "commentId": "comment24038178",
       "kind": "comment",
-      "time": 1797891480
+      "time": 1797865200
     },
     {
       "name": "럭키",
@@ -577,9 +577,9 @@
       "series": "kb2",
       "assets": {
         "894092650": 418,
-        "911064340": 184
+        "911064340": 185
       },
-      "total": 602
+      "total": 603
     }
   },
   "next": [
