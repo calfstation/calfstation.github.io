@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T13:18:06+09:00",
+  "generatedAt": "2026-12-22T20:50:57+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,24 +18,32 @@
   ],
   "friends": [
     {
+      "name": "dd",
+      "text": "감사합니다 정말감사합니다~!!!",
+      "link": "/126",
+      "commentId": "comment24038701",
+      "kind": "comment",
+      "time": 1797915300
+    },
+    {
       "name": "BOLFKANG77",
       "text": "감사드립니다. 정말 고생하셨습니다.",
       "link": "/126",
       "commentId": "comment24038178",
       "kind": "comment",
       "time": 1797891480
-    },
-    {
-      "name": "럭키",
-      "text": "감사합니다~ 덕분에 정발 수준의 좋은 퀄리티를 느끼며 패치 잘 받아갑니다⋯",
-      "link": "/126",
-      "commentId": "comment24037689",
-      "kind": "comment",
-      "time": 1797842160
     }
   ],
   "recentCommentBackup": [
     {
+      "name": "dd",
+      "text": "감사합니다 정말감사합니다~!!!",
+      "link": "/126",
+      "commentId": "comment24038701",
+      "kind": "comment",
+      "time": 1797915300
+    },
+    {
       "name": "BOLFKANG77",
       "text": "감사드립니다. 정말 고생하셨습니다.",
       "link": "/126",
@@ -49,7 +57,7 @@
       "link": "/126",
       "commentId": "comment24037689",
       "kind": "comment",
-      "time": 1797842160
+      "time": 1797778800
     },
     {
       "name": "din5",
@@ -560,18 +568,18 @@
         "664179046": 890,
         "680478905": 542,
         "680481021": 8,
-        "781686360": 403,
+        "781686360": 404,
         "781686447": 3
       },
-      "total": 4813
+      "total": 4814
     },
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 415,
-        "911064340": 157
+        "894092650": 417,
+        "911064340": 174
       },
-      "total": 572
+      "total": 591
     }
   },
   "next": [
