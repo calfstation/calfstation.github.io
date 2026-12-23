@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T08:25:39+09:00",
+  "generatedAt": "2026-12-23T12:34:58+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -577,9 +577,9 @@
       "series": "kb2",
       "assets": {
         "894092650": 418,
-        "911064340": 185
+        "911064340": 187
       },
-      "total": 603
+      "total": 605
     }
   },
   "next": [
