@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T07:20:28+09:00",
+  "generatedAt": "2026-12-24T11:48:31+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,62 +18,30 @@
   ],
   "friends": [
     {
-      "name": "머찐오빠",
-      "text": "패치 감사합니다~ 안드로이드 nes.emu 에서는 실행하면 검정화면에서 ⋯",
-      "link": "/39",
-      "commentId": "comment24040829",
+      "name": "ㅇㅇ",
+      "text": "정성스런 한글패치 감사합니다. 혹시 가능하다면 버그제보 하나 하고싶습니다⋯",
+      "link": "/126",
+      "commentId": "comment24041280",
       "kind": "comment",
-      "time": 1798038720
+      "time": 1798079640
     },
     {
-      "name": "dd",
-      "text": "감사합니다 정말감사합니다~!!!",
-      "link": "/126",
-      "commentId": "comment24038701",
-      "kind": "comment",
-      "time": 1797865200
+      "name": "시에라",
+      "text": "모모타로 감사합니다^^ 실기 완벽하구요 정말 감사합니다 어릴때 게임월드로 보면서 상상했던 게임인데 덕분에 제컬렉션에 등록했네요 이제 천외마경2 하나남았네요 감사합니다 근데 공작왕은 나이들어하니 어렵내요 ㅋㅋ",
+      "link": "/guestbook",
+      "commentId": "",
+      "kind": "guestbook",
+      "time": 1796585520.0
     }
   ],
   "recentCommentBackup": [
     {
-      "name": "머찐오빠",
-      "text": "패치 감사합니다~ 안드로이드 nes.emu 에서는 실행하면 검정화면에서 ⋯",
-      "link": "/39",
-      "commentId": "comment24040829",
-      "kind": "comment",
-      "time": 1798038720
-    },
-    {
-      "name": "dd",
-      "text": "감사합니다 정말감사합니다~!!!",
+      "name": "ㅇㅇ",
+      "text": "정성스런 한글패치 감사합니다. 혹시 가능하다면 버그제보 하나 하고싶습니다⋯",
       "link": "/126",
-      "commentId": "comment24038701",
+      "commentId": "comment24041280",
       "kind": "comment",
-      "time": 1797865200
-    },
-    {
-      "name": "BOLFKANG77",
-      "text": "감사드립니다. 정말 고생하셨습니다.",
-      "link": "/126",
-      "commentId": "comment24038178",
-      "kind": "comment",
-      "time": 1797865200
-    },
-    {
-      "name": "럭키",
-      "text": "감사합니다~ 덕분에 정발 수준의 좋은 퀄리티를 느끼며 패치 잘 받아갑니다⋯",
-      "link": "/126",
-      "commentId": "comment24037689",
-      "kind": "comment",
-      "time": 1797778800
-    },
-    {
-      "name": "din5",
-      "text": "앗. 지금 세이브 파일하고 states 파일을 준비하고 있었는데 이미 해⋯",
-      "link": "/39",
-      "commentId": "comment24036806",
-      "kind": "comment",
-      "time": 1797778800
+      "time": 1798079640
     }
   ],
   "patch": [
@@ -585,9 +553,9 @@
       "series": "kb2",
       "assets": {
         "894092650": 418,
-        "911064340": 202
+        "911064340": 204
       },
-      "total": 620
+      "total": 622
     }
   },
   "next": [
