@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T01:29:38+09:00",
+  "generatedAt": "2026-12-31T03:26:36+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -571,7 +571,7 @@
       "average": 100,
       "platform": "",
       "test": "progress",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbXEVG2%2FdJMcaasE3r8%2FAAAAAAAAAAAAAAAAAAAAAKdUEZEG6DmDQCLGwYQT2P9o0fw1KidciP9IzZQXI2MI%2Ftfile.dat%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DUnkHU3hyDIKB44ynec%252Fi92WNl4E%253D"
+      "image": "https://calfstation.github.io/screenshots/next-14.jpg"
     }
   ],
   "nextCompleted": [
@@ -586,7 +586,7 @@
       "average": 100,
       "platform": "pce",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fb71eTj%2FdJMcaf9UGrX%2FAAAAAAAAAAAAAAAAAAAAABRAqRBJDxdwsJE-o7QWHg8g_H5FjOHkFVtdNOwn5tKV%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6haqm6FRQ92qmsyJyVFcL5dJ7x4%253D"
+      "image": "https://calfstation.github.io/screenshots/next-118.png"
     },
     {
       "url": "/117",
@@ -599,7 +599,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FL82Sc%2FdJMcadEatLY%2FAAAAAAAAAAAAAAAAAAAAADvyQF1h8W00ePpTuCYd89u4oJVoXcVpCyMHiEwwkDNz%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D860iS8oDCRwsQmdgGG9598g2GRo%253D"
+      "image": "https://calfstation.github.io/screenshots/next-117.jpg"
     },
     {
       "url": "/114",
@@ -612,7 +612,7 @@
       "average": 100,
       "platform": "sfc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FFEl9E%2FdJMcaiTlYW4%2FAAAAAAAAAAAAAAAAAAAAAFHi8U5Tuh9bNhHKWMn6nTBJCF8MsKNPx6hroR7hOgRN%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D8b1u7FFFNQIiuM6xDXCAjApiyi8%253D"
+      "image": "https://calfstation.github.io/screenshots/next-114.webp"
     },
     {
       "url": "/100",
@@ -625,7 +625,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png"
+      "image": "https://calfstation.github.io/screenshots/next-100.png"
     },
     {
       "url": "/91",
@@ -638,7 +638,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FCXN2I%2FdJMcajxAH8G%2FAAAAAAAAAAAAAAAAAAAAACZkRE3wkzmcked1Zvb8i3Q0QOZSxUPvWzlmZD_saqgZ%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dy%252FhMmR%252F0V5QmmPwD%252B91gnVLj3Ak%253D"
+      "image": "https://calfstation.github.io/screenshots/next-91.jpg"
     },
     {
       "url": "/90",
@@ -651,7 +651,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Ft1.daumcdn.net%2Ftistory_admin%2Fstatic%2Fimages%2FopenGraph%2Fopengraph.png"
+      "image": "https://calfstation.github.io/screenshots/next-90.png"
     },
     {
       "url": "/89",
@@ -664,7 +664,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FpB45d%2FdJMb99VUi4S%2FAAAAAAAAAAAAAAAAAAAAAHs4-rbJeuKkhCdbm_Nh0pDBJ2QToxqCOf6g4fLdWzPT%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DQvjhVDYQPX1fEDEf8nxufo0i51w%253D"
+      "image": "https://calfstation.github.io/screenshots/next-89.png"
     },
     {
       "url": "/88",
@@ -677,7 +677,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fl7XTK%2FdJMcagtZHrQ%2FAAAAAAAAAAAAAAAAAAAAAFjXikGfg8LIwgrJppFkiEcyKjKAj00oLrOLh5j3oQAs%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D8uUY9zjIkwCGFUxSiA1rF6mVuIE%253D"
+      "image": "https://calfstation.github.io/screenshots/next-88.webp"
     },
     {
       "url": "/83",
@@ -690,7 +690,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FMbnfh%2FdJMcagm6lp0%2FAAAAAAAAAAAAAAAAAAAAAFuBMHY5KEgyc_cOgkwfKm1JdPo5VrqktJ0YMxj_DN4s%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DdBe3AgwEZ3OLEGpTQSsnCC0JYtg%253D"
+      "image": "https://calfstation.github.io/screenshots/next-83.jpg"
     },
     {
       "url": "/82",
@@ -703,7 +703,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FrCUvO%2FdJMb992FMRo%2FAAAAAAAAAAAAAAAAAAAAADWVH56t1ujJMjR1QR625T1ZV24xHhr-tWZS4eCdvTgf%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DG5fz39OoyF8%252F6hLy0MU1iKsL%252Bu4%253D"
+      "image": "https://calfstation.github.io/screenshots/next-82.png"
     },
     {
       "url": "/73",
@@ -716,7 +716,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FS4Cv2%2FdJMcag1uLMW%2FAAAAAAAAAAAAAAAAAAAAABfBX8fSMfXWKHf1P2PvVgn4ZP91bQXnSr2SG-8Tcj9_%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DnrmW88uc4hYUvmsU3jsIis%252F4BJE%253D"
+      "image": "https://calfstation.github.io/screenshots/next-73.jpg"
     },
     {
       "url": "/72",
@@ -729,7 +729,7 @@
       "average": 100,
       "platform": "ps2",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FldPXH%2FdJMcacdN7EI%2FAAAAAAAAAAAAAAAAAAAAALkxpUh_GE41gFxmid6gKNAfefQrIx5p2V3b469NcaQJ%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Dra%252Be9gbkT%252FgFgWPcVsivGXsPLBk%253D"
+      "image": "https://calfstation.github.io/screenshots/next-72.webp"
     },
     {
       "url": "/70",
@@ -742,7 +742,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbqZCBb%2FdJMcah7ptul%2FAAAAAAAAAAAAAAAAAAAAAK3h-Rech3qkfkSRYpwLqml5iPTQNt__sV6eeNPdKAbx%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DzXaavC9TKqlqkrsMBoaekIEkcVM%253D"
+      "image": "https://calfstation.github.io/screenshots/next-70.webp"
     },
     {
       "url": "/69",
@@ -755,7 +755,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F9S8E5%2FdJMcadDA7gm%2FAAAAAAAAAAAAAAAAAAAAAJ_pTumQJ1Gy7cKhsKNEFd_V5gJxMSvXClu7bRCfCsb0%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DwIViGpBiR35mboE8Evt849%252BhKJs%253D"
+      "image": "https://calfstation.github.io/screenshots/next-69.png"
     },
     {
       "url": "/68",
@@ -768,7 +768,7 @@
       "average": 100,
       "platform": "ps1",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbFXdoG%2FdJMcajcUw2E%2FAAAAAAAAAAAAAAAAAAAAABrSUMtgeojKfEv0ZarwjyP9TSzsu9QKUfB5u7FmpjH6%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D0AcXAMbl2ozE0x4PABXZGSifX1c%253D"
+      "image": "https://calfstation.github.io/screenshots/next-68.jpg"
     },
     {
       "url": "/63",
@@ -781,7 +781,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcxUB30%2FdJMcaaty6s0%2FAAAAAAAAAAAAAAAAAAAAAEO0aGKq99oPIcsIG1mRA2kiM-0sia4ykymsF8fY1IVh%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D9h4sc6RHbPMJ88YhQcaZsBDHjio%253D"
+      "image": "https://calfstation.github.io/screenshots/next-63.png"
     },
     {
       "url": "/53",
@@ -794,7 +794,7 @@
       "average": 100,
       "platform": "gb",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2Fk6Yif%2FdJMcabMM3QI%2FAAAAAAAAAAAAAAAAAAAAAGwR78o8CN3wwL7kFr0IYK55cQ1ulmtbumTfCLjvZj1z%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DFyQoh7cXKiCJoojst1hFg%252FalHbo%253D"
+      "image": "https://calfstation.github.io/screenshots/next-53.jpg"
     },
     {
       "url": "/49",
@@ -807,7 +807,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbE0Vm4%2FdJMcagmK392%2FAAAAAAAAAAAAAAAAAAAAAKWVK1fI2OsB7DYSzoxbrnibEDeNLmj_4-WpYZh9kq4J%2Fimg.png%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DFrFjw9Hyt0PvlJa7TEG2HLebJew%253D"
+      "image": "https://calfstation.github.io/screenshots/next-49.png"
     },
     {
       "url": "/47",
@@ -820,7 +820,7 @@
       "average": 100,
       "platform": "sfc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FclZjfm%2FdJMcablxUD0%2FAAAAAAAAAAAAAAAAAAAAABI_OkKiV61yr43YQPSzka42KBNZaqUuj127-6gpISkC%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DC6WU8AVjXr1322SQ%252Fg7wDkBFTSk%253D"
+      "image": "https://calfstation.github.io/screenshots/next-47.webp"
     },
     {
       "url": "/46",
@@ -833,7 +833,7 @@
       "average": 100,
       "platform": "md",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FJFtFX%2FdJMcacdyW4y%2FAAAAAAAAAAAAAAAAAAAAAPL5jQEgNWCLjy2PVxBzAGyphok2mx-iQBLu0cdTERaI%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DA7h7rf%252Fc%252FDsPCcxoLOaeHw%252B7X6A%253D"
+      "image": "https://calfstation.github.io/screenshots/next-46.webp"
     },
     {
       "url": "/45",
@@ -846,7 +846,7 @@
       "average": 100,
       "platform": "gb",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FbjJdHg%2FdJMcab0aVzr%2FAAAAAAAAAAAAAAAAAAAAABKgeHFJr5f8AG8CKnheBKvOH2Oir2fKXdKb0VIXM663%2Fimg.jpg%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6QZgwjaV%252BitMQn3OwDeImCdi4LM%253D"
+      "image": "https://calfstation.github.io/screenshots/next-45.jpg"
     },
     {
       "url": "/44",
@@ -859,7 +859,7 @@
       "average": 100,
       "platform": "gb",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FwTPiq%2FdJMcajw5WSq%2FAAAAAAAAAAAAAAAAAAAAALgRgKmlLy2qvpbB154aYmP_Ln6yPP5Xchnr72dbZsjj%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DWe75EiDW8TOFfKras0tYpTSLvBM%253D"
+      "image": "https://calfstation.github.io/screenshots/next-44.webp"
     },
     {
       "url": "/43",
@@ -872,7 +872,7 @@
       "average": 100,
       "platform": "gb",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2F4uL16%2FdJMcac5Iluc%2FAAAAAAAAAAAAAAAAAAAAAIbgrhGfW9xN6cBjO8EQDlmMugXdF_f9EofmMCGDX4VB%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DjEdoQ6KdAPdrcX1OCgRpNluvAnw%253D"
+      "image": "https://calfstation.github.io/screenshots/next-43.webp"
     },
     {
       "url": "/42",
@@ -885,7 +885,7 @@
       "average": 100,
       "platform": "gb",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcRUHqa%2FdJMcaa0730P%2FAAAAAAAAAAAAAAAAAAAAAMibtZeLX39uj5mixEkmr3lGKqMv6OPO5abNfUhuGCuB%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D3mMqcNmYbSzl5m2kWRZYHs8Z2RU%253D"
+      "image": "https://calfstation.github.io/screenshots/next-42.webp"
     },
     {
       "url": "/21",
@@ -898,7 +898,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FdKtu7T%2FdJMcadv7Wjl%2FAAAAAAAAAAAAAAAAAAAAAJG2unecOa-4aKAH8kBSsfr0vZCS2mlpxU8eWIC121Dt%2Fimg.webp%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3Drwc9fKfeNHSbw4EvJALfAid876I%253D"
+      "image": "https://calfstation.github.io/screenshots/next-21.webp"
     },
     {
       "url": "/15",
@@ -911,7 +911,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcN0Xmp%2FdJMcabLVwzf%2FAAAAAAAAAAAAAAAAAAAAANZal4N51jVwqSPntn3Zoqhl54rpOP3YVQx33VivM6oO%2Ftfile.dat%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DUIIhSP8V%252FU%252BYaanIXy4g%252BDZykE0%253D"
+      "image": "https://calfstation.github.io/screenshots/next-15.jpg"
     },
     {
       "url": "/13",
@@ -924,7 +924,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcAymmz%2FdJMcab571XB%2FAAAAAAAAAAAAAAAAAAAAAHNKW8A1S7RSjDqKOqCMSJCFbdjPbaD_9Nb9MwM-kF6E%2Ftfile.dat%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3D6MRMEVDprmkKlXyPkJJlH6rCbUI%253D"
+      "image": "https://calfstation.github.io/screenshots/next-13.webp"
     },
     {
       "url": "/12",
@@ -937,7 +937,7 @@
       "average": 100,
       "platform": "fc",
       "test": "complete",
-      "image": "https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdna%2FcmeXRB%2FdJMcabLU3z3%2FAAAAAAAAAAAAAAAAAAAAAJsC8R3r8OeceiKh1P1ViV9EA5aXUgfL5jnfkpHRqGT7%2Ftfile.dat%3Fcredential%3DyqXZFxpELC7KVnFOS48ylbz2pIh7yKj8%26expires%3D1798729199%26allow_ip%3D%26allow_referer%3D%26signature%3DAMdCLdHwLHp%252Br3f9tJlPL9cNWRg%253D"
+      "image": "https://calfstation.github.io/screenshots/next-12.webp"
     }
   ],
   "nextSummary": {
