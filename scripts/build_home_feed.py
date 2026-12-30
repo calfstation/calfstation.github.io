@@ -421,6 +421,56 @@ def is_next_complete(value: str | None) -> bool:
     }
 
 
+def permanent_next_image(post: dict) -> str:
+    """Keep one original thumbnail per post, independently of CDN signatures."""
+    path = post.get("path") or post.get("url", "")
+    if not re.fullmatch(r"/[0-9]+", path):
+        return ""
+    folder = OUT.parent / "screenshots"
+    stem = "next-" + path[1:]
+    base = "https://calfstation.github.io/screenshots/"
+    formats = {"JPEG": "jpg", "PNG": "png", "WEBP": "webp", "GIF": "gif"}
+    for suffix in formats.values():
+        target = folder / f"{stem}.{suffix}"
+        if target.is_file() and target.stat().st_size:
+            return base + target.name
+
+    url = post.get("image") or ""
+    if url.startswith(base) and "?" not in url:
+        return url
+    parsed = urlparse(url)
+    if parsed.scheme != "https" or parsed.hostname not in {
+        "img1.daumcdn.net", "img2.daumcdn.net", "blog.kakaocdn.net",
+        "t1.daumcdn.net", "t1.kakaocdn.net",
+    }:
+        return ""
+    try:
+        from io import BytesIO
+        from PIL import Image
+        with SESSION.get(url, timeout=(4, 12), stream=True, allow_redirects=False) as response:
+            if response.status_code != 200:
+                raise ValueError(f"HTTP {response.status_code}")
+            data = bytearray()
+            for chunk in response.iter_content(65536):
+                data.extend(chunk)
+                if len(data) > 8 * 1024 * 1024:
+                    raise ValueError("oversized thumbnail")
+        with Image.open(BytesIO(data)) as image:
+            suffix = formats[image.format]
+            if image.width * image.height > 16000000:
+                raise ValueError("oversized dimensions")
+            image.load()
+        folder.mkdir(exist_ok=True)
+        target = folder / f"{stem}.{suffix}"
+        temp = folder / f".{stem}.tmp"
+        temp.write_bytes(data)
+        temp.replace(target)
+        return base + target.name
+    except (OSError, ValueError, KeyError, Image.DecompressionBombError) as exc:
+        print(f"[next] retry thumbnail {path} on next run ({type(exc).__name__})", file=sys.stderr)
+        return ""
+
+
 def enrich_next(post: dict) -> dict | None:
     try:
         soup = fetch_soup(urljoin(BASE, post["url"]))
@@ -850,6 +900,9 @@ def main() -> None:
         )
         if item
     ]
+
+    for item in next_posts:
+        item["image"] = permanent_next_image(item)
 
     next_active_posts = [
         item
