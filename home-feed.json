@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T17:32:29+09:00",
+  "generatedAt": "2026-12-31T01:29:38+09:00",
   "source": "CALF-STATION-GITHUB-ACTIONS",
   "daily": [
     {
@@ -18,30 +18,30 @@
   ],
   "friends": [
     {
+      "name": "농부맨",
+      "text": "감사합니다! 야희님이 방송도 했었군요!",
+      "link": "/39",
+      "commentId": "comment24053274",
+      "kind": "comment",
+      "time": 1798634460
+    },
+    {
       "name": "히로",
       "text": "한글화 감사합니다! 덕분에 열혈 시리즈 제대로 플레이합니다!!! ^^",
       "link": "/guestbook",
       "commentId": "",
       "kind": "guestbook",
       "time": 1798113480.0
-    },
-    {
-      "name": "ㅇㅇ",
-      "text": "정성스런 한글패치 감사합니다. 혹시 가능하다면 버그제보 하나 하고싶습니다⋯",
-      "link": "/126",
-      "commentId": "comment24041280",
-      "kind": "comment",
-      "time": 1798079640
     }
   ],
   "recentCommentBackup": [
     {
-      "name": "ㅇㅇ",
-      "text": "정성스런 한글패치 감사합니다. 혹시 가능하다면 버그제보 하나 하고싶습니다⋯",
-      "link": "/126",
-      "commentId": "comment24041280",
+      "name": "농부맨",
+      "text": "감사합니다! 야희님이 방송도 했었군요!",
+      "link": "/39",
+      "commentId": "comment24053274",
       "kind": "comment",
-      "time": 1798079640
+      "time": 1798634460
     }
   ],
   "patch": [
@@ -552,11 +552,11 @@
     "126": {
       "series": "kb2",
       "assets": {
-        "894092650": 425,
-        "911064340": 212,
-        "933204891": 204
+        "894092650": 427,
+        "911064340": 213,
+        "933204891": 208
       },
-      "total": 841
+      "total": 848
     }
   },
   "next": [
