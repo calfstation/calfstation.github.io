@@ -35,7 +35,7 @@ jobs:
 
       - name: Install parser
         run: |
-          python -m pip install --disable-pip-version-check requests beautifulsoup4
+          python -m pip install --disable-pip-version-check requests beautifulsoup4 Pillow
 
       - name: Refresh and publish home-feed.json
         shell: bash
@@ -56,6 +56,9 @@ jobs:
             python scripts/build_home_feed.py
 
             git add home-feed.json
+            if [[ -n "$(compgen -G 'screenshots/next-*')" ]]; then
+              git add -- screenshots/next-*
+            fi
 
             if git diff --cached --quiet; then
               echo "home-feed.json unchanged"
