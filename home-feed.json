@@ -31,7 +31,11 @@
       "link": "/39",
       "commentId": "comment24053274",
       "kind": "comment",
-      "time": 1798556400
+      "time": 1798634460,
+      "timeSource": "absolute",
+      "timePrecision": "minute",
+      "timeEstimated": false,
+      "timeRaw": "2026. 12. 30. 21:41"
     }
   ],
   "recentCommentBackup": [
@@ -49,7 +53,11 @@
       "link": "/39",
       "commentId": "comment24053274",
       "kind": "comment",
-      "time": 1798556400
+      "time": 1798634460,
+      "timeSource": "absolute",
+      "timePrecision": "minute",
+      "timeEstimated": false,
+      "timeRaw": "2026. 12. 30. 21:41"
     }
   ],
   "patch": [
