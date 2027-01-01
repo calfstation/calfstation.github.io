@@ -508,15 +508,48 @@ def enrich_next(post: dict) -> dict | None:
         return None
 
 
-def parse_time(text: str) -> float:
-    text = clean(text)
-    if not text:
-        return 0
+TIME_FIELDS = ("time", "timeSource", "timePrecision", "timeEstimated", "timeRaw")
 
-    now = datetime.now(KST)
+
+def parse_time(text: str, *, now: datetime | None = None) -> float:
+    """Backward-compatible numeric sorting value; see parse_time_info for provenance."""
+    return parse_time_info(text, now=now)["time"]
+
+
+def parse_time_info(text: str, *, now: datetime | None = None) -> dict:
+    """Separate source-supplied timestamps from inferred dates and day boundaries.
+
+    `time` remains a Unix sorting value for schema-1 consumers. A date-only
+    midnight is NOT a claimed creation time. Minute precision does not prove
+    that the original seconds were zero.
+    """
+    text = clean(text)
+    now = now or datetime.now(KST)
+    if now.tzinfo is None:
+        raise ValueError("now must be timezone-aware")
+    now = now.astimezone(KST)
+
+    def result(ts=0, source="unknown", precision="unknown", estimated=True):
+        if not ts:
+            source, precision, estimated = "unknown", "unknown", True
+        return {"time": ts, "timeSource": source, "timePrecision": precision,
+                "timeEstimated": estimated, "timeRaw": text}
+
+    if not text:
+        return result()
+
+    # Do not let the legacy date regex silently truncate ISO time/offset/seconds.
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?", text):
+        try:
+            dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+            dt = dt if dt.tzinfo else dt.replace(tzinfo=KST)
+            precision = "second" if re.search(r"[T ]\d{2}:\d{2}:\d{2}", text) else "minute"
+            return result(dt.timestamp(), "absolute", precision, False)
+        except ValueError:
+            return result()
 
     if re.search(r"방금|지금", text):
-        return now.timestamp()
+        return result(now.timestamp(), "relative", "second")
 
     m = re.search(r"(\d+)\s*(초|분|시간|일|주)\s*전", text)
     if m:
@@ -529,7 +562,9 @@ def parse_time(text: str) -> float:
             "일": 86400,
             "주": 604800,
         }[unit]
-        return (now - timedelta(seconds=amount * seconds)).timestamp()
+        return result((now - timedelta(seconds=amount * seconds)).timestamp(),
+                      "relative", {"초": "second", "분": "minute", "시간": "hour",
+                                   "일": "day", "주": "week"}[unit])
 
     def make_dt(
         year: int,
@@ -539,6 +574,8 @@ def parse_time(text: str) -> float:
         minute: int = 0,
         ampm: str = "",
     ) -> float:
+        if ampm and not 1 <= hour <= 12:
+            return 0
         if ampm == "오후" and hour < 12:
             hour += 12
         elif ampm == "오전" and hour == 12:
@@ -556,61 +593,43 @@ def parse_time(text: str) -> float:
         except ValueError:
             return 0
 
-    m = re.search(
+    # Full matches prevent invalid time suffixes being accepted as date-only.
+    m = re.fullmatch(
         r"(\d{4})\s*[.\-/]\s*(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?"
         r"(?:\s*(오전|오후)?\s*(\d{1,2}):(\d{2}))?",
         text,
     )
     if m:
-        return make_dt(
-            int(m.group(1)),
-            int(m.group(2)),
-            int(m.group(3)),
-            int(m.group(5) or 0),
-            int(m.group(6) or 0),
-            m.group(4) or "",
-        )
+        ts = make_dt(int(m[1]), int(m[2]), int(m[3]),
+                     int(m[5] or 0), int(m[6] or 0), m[4] or "")
+        return result(ts, "absolute" if m[5] else "date_only",
+                      "minute" if m[5] else "day", not bool(m[5]))
 
-    m = re.search(
-        r"(?<!\d)(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?"
-        r"(?:\s*(오전|오후)?\s*(\d{1,2}):(\d{2}))?(?!\d)",
+    m = re.fullmatch(
+        r"(\d{1,2})\s*[.\-/]\s*(\d{1,2})\.?"
+        r"(?:\s*(오전|오후)?\s*(\d{1,2}):(\d{2}))?",
         text,
     )
     if m:
-        month = int(m.group(1))
-        day = int(m.group(2))
-        hour = int(m.group(4) or 0)
-        minute = int(m.group(5) or 0)
-        ampm = m.group(3) or ""
-
+        month, day = int(m[1]), int(m[2])
+        hour, minute, ampm = int(m[4] or 0), int(m[5] or 0), m[3] or ""
         ts = make_dt(now.year, month, day, hour, minute, ampm)
         if ts and ts > (now + timedelta(days=1)).timestamp():
             ts = make_dt(now.year - 1, month, day, hour, minute, ampm)
-        return ts
+        return result(ts, "inferred_year" if m[4] else "date_only",
+                      "minute" if m[4] else "day")
 
-    m = re.search(
-        r"(?:^|\s)(오전|오후)?\s*(\d{1,2}):(\d{2})(?:$|\s)",
-        text,
-    )
+    m = re.fullmatch(r"(오전|오후)?\s*(\d{1,2}):(\d{2})", text)
     if m:
-        hour = int(m.group(2))
-        minute = int(m.group(3))
-        ampm = m.group(1) or ""
-
+        hour, minute, ampm = int(m[2]), int(m[3]), m[1] or ""
         ts = make_dt(now.year, now.month, now.day, hour, minute, ampm)
         if ts and ts > (now + timedelta(minutes=5)).timestamp():
             yesterday = now - timedelta(days=1)
-            ts = make_dt(
-                yesterday.year,
-                yesterday.month,
-                yesterday.day,
-                hour,
-                minute,
-                ampm,
-            )
-        return ts
+            ts = make_dt(yesterday.year, yesterday.month, yesterday.day,
+                         hour, minute, ampm)
+        return result(ts, "inferred_day", "minute")
 
-    return 0
+    return result()
 
 
 def parse_recent_comments(home: BeautifulSoup) -> list[dict]:
@@ -647,7 +666,7 @@ def parse_recent_comments(home: BeautifulSoup) -> list[dict]:
             "link": path,
             "commentId": comment_match.group(1) if comment_match else "",
             "kind": "comment",
-            "time": parse_time(time_text),
+            **parse_time_info(time_text),
             "_index": index,
         })
     return items
@@ -684,7 +703,7 @@ def parse_guestbook_hidden(guest: BeautifulSoup) -> list[dict]:
             "link": "/guestbook",
             "commentId": "",
             "kind": "guestbook",
-            "time": parse_time(time_text),
+            **parse_time_info(time_text),
             "_index": index,
         })
 
@@ -730,7 +749,7 @@ def parse_guestbook_fallback(guest: BeautifulSoup) -> list[dict]:
             "link": "/guestbook",
             "commentId": "",
             "kind": "guestbook",
-            "time": parse_time(time_text),
+            **parse_time_info(time_text),
             "_index": index,
         })
 
@@ -772,15 +791,42 @@ def merge_friends(comments: list[dict], guestbook: list[dict]) -> list[dict]:
 
 
 
+def comment_key(row: dict) -> tuple:
+    return (("id", row["commentId"]) if row["commentId"] else
+            ("text", row["name"], row["text"], row["link"]))
+
+
+def time_quality(row: dict) -> tuple[int, int]:
+    # An existing numeric cache has unknown provenance, not verified precision.
+    # Keep it stable against new estimates; explicit dates+times can correct it.
+    source = row.get("timeSource", "legacy_unknown")
+    rank = {"unknown": 0, "date_only": 1, "relative": 2,
+            "inferred_day": 3, "inferred_year": 4,
+            "legacy_unknown": 5, "absolute": 6}.get(source, 0)
+    precision = {"unknown": 0, "week": 1, "day": 2, "hour": 3,
+                 "minute": 4, "second": 5}.get(row.get("timePrecision"), 0)
+    return rank, precision
+
+
 def preserve_last_known_comments(
     observed: list[dict],
     previous: list[dict],
     limit: int = 10,
+    *,
+    now: datetime | None = None,
 ) -> list[dict]:
-    """Avoid regressing to old guestbook entries if Tistory stops supplying
-    recent comments temporarily. Public comments are cached for up to 7 days.
+    """Reconcile each identity before freshness selection, sorting and TTL.
+
+    Coarser estimates cannot erase an existing time. Equal-quality estimates
+    stay anchored; full absolute timestamps may correct even to an earlier time.
+    Missing-source fallback and the seven-day retention policy are preserved.
     """
-    now = datetime.now(KST).timestamp()
+    if limit <= 0:
+        return []
+    clock = now or datetime.now(KST)
+    if clock.tzinfo is None:
+        raise ValueError("now must be timezone-aware")
+    now_ts = clock.timestamp()
     max_age = 7 * 24 * 60 * 60
 
     def valid(rows: list[dict]) -> list[dict]:
@@ -796,40 +842,54 @@ def preserve_last_known_comments(
                 continue
             if not name or not body or name in OWNER_NAMES:
                 continue
-            if not (0 < ts <= now + 3600) or now - ts > max_age:
+            if not (0 < ts <= now_ts + 3600):
                 continue
+            source = row.get("timeSource", "legacy_unknown")
+            if source not in {"absolute", "date_only", "relative", "inferred_day",
+                              "inferred_year", "legacy_unknown", "unknown"}:
+                source = "legacy_unknown"
             items.append({
-                "name": name,
-                "text": body,
-                "link": clean(row.get("link")),
-                "commentId": clean(row.get("commentId")),
-                "kind": "comment",
-                "time": int(ts),
+                "name": name, "text": body, "link": clean(row.get("link")),
+                "commentId": clean(row.get("commentId")), "kind": "comment",
+                "time": int(ts), "timeSource": source,
+                "timePrecision": row.get("timePrecision", "unknown"),
+                "timeEstimated": source != "absolute",
+                "timeRaw": clean(row.get("timeRaw")),
             })
         return items
 
-    live = valid(observed)
-    cached = valid(previous)
+    def by_identity(rows):
+        result = {}
+        for row in rows:
+            key = comment_key(row)
+            if key not in result or time_quality(row) > time_quality(result[key]):
+                result[key] = row
+        return result
+
+    cached_by_key = by_identity(valid(previous))
+    live_by_key = by_identity(valid(observed))
+    for key, item in live_by_key.items():
+        old = cached_by_key.get(key)
+        if old is None:
+            continue
+        new_quality, old_quality = time_quality(item), time_quality(old)
+        if (new_quality < old_quality or
+                (new_quality == old_quality and item["timeSource"] != "absolute")):
+            # Preserve only time evidence; retain the current body/name/link.
+            item.update({field: old[field] for field in TIME_FIELDS})
+
+    def fresh(rows):
+        return [row for row in rows if now_ts - row["time"] <= max_age]
+
+    live = fresh(live_by_key.values())
+    cached = fresh(cached_by_key.values())
     latest_live = max((item["time"] for item in live), default=0)
     latest_cached = max((item["time"] for item in cached), default=0)
-
-    # Current comments win when current source is fresh. When the source is
-    # empty or older than a verified snapshot, keep that newer snapshot.
-    candidates = live if latest_live >= latest_cached else live + cached
-    selected = []
-    seen = set()
-    for item in sorted(candidates, key=lambda row: row["time"], reverse=True):
-        key = (
-            ("id", item["commentId"]) if item["commentId"]
-            else ("text", item["name"], item["text"], item["link"])
-        )
-        if key in seen:
-            continue
-        seen.add(key)
-        selected.append(item)
-        if len(selected) >= limit:
-            break
-    return selected
+    candidates = live
+    if latest_live < latest_cached:
+        # Never reinsert the superseded timestamp of a reconciled identity.
+        candidates += [row for row in cached if comment_key(row) not in live_by_key]
+    return sorted(candidates, key=lambda row: row["time"], reverse=True)[:limit]
 
 
 def main() -> None:
@@ -938,7 +998,7 @@ def main() -> None:
             if comments:
                 break
     # Tistory may transiently omit <s_rctrp_rep> in the public HTML.
-    # Do not replace newer, verified comments with older guestbook entries.
+    # Do not replace newer cached comments with older guestbook entries.
     try:
         previous_feed = json.loads(OUT.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -992,7 +1052,7 @@ def main() -> None:
         "daily": len(feed["daily"]),
         "friends": len(feed["friends"]),
         "liveComments": len(comments),
-        "verifiedRecentComments": len(recent_comments),
+        "preservedRecentComments": len(recent_comments),
         "patch": len(feed["patch"]),
         "patchArchive": len(feed["patchArchive"]),
         "patchPlatforms": feed["patchSummary"]["byPlatform"],
